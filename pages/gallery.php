@@ -56,6 +56,7 @@
             <li class="active"><a href="#">Gallery</a></li>
             <li><a href="contactus.php">Contact us</a></li>
             <li><a href="aboutus.php">About us</a></li>
+            <li><a href="queries.php">Queries</a></li>
           </ul>
 
         </div>
@@ -67,8 +68,6 @@
       <div class="row">
         <div class="col-lg-6">
           <div class="jumbotron">
-            <!-- <h1>Site under construction</h1> -->
-            <!-- <i class="fa fa-terminal fa-2x"></i> -->
 <span class="medium">
 <xmp>
   <page>
@@ -82,12 +81,6 @@
 </span>
 
             <p>
-              <!-- <i class="fa fa-server fa-5x"></i> -->
-              <!-- <i class="fa fa-sign-language fa-5x"></i> -->
-              <!-- <i class="fa fa-television fa-5x"></i> -->
-              <!-- <i class="fa fa-wrench fa-5x"></i> -->
-              <!-- <i class="fa fa-wheelchair fa-5x"></i> -->
-              <!-- <i class="fa fa-send-o fa-5x"></i> -->
             </p>
 
           </div>
@@ -95,8 +88,6 @@
 
         <div class="col-lg-6">
           <div class="jumbotron">
-            <!-- <h1>Site under construction</h1> -->
-            <!-- <i class="fa fa-terminal fa-2x"></i> -->
 <span class="medium">
 <xmp>
   <work>
