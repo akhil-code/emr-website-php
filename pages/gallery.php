@@ -1,9 +1,9 @@
 <?php
-  
+
   header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
   header("Cache-Control: post-check=0, pre-check=0", false);
   header("Pragma: no-cache");
-  
+
 ?>
 
 <!DOCTYPE html>
@@ -15,7 +15,7 @@
     <meta name="description" content=""/>
     <meta name="author" content="">
 
-    <title>NIT KKR's Voting System | Control</title>
+    <title>EmR | Gallery</title>
     <link rel="icon" href="../img/icon.png" sizes="32x32"/>
 
     <!-- bootstrap core css -->
@@ -24,13 +24,19 @@
     <link href="../css/stylish-portfolio.css" rel="stylesheet">
     <link href="../font-awesome/css/font-awesome.min.css" rel="stylesheet">
     <style>
-      .huge{
-        font-size: 34px;
+      @media screen and (min-width:100px) {
+          .medium{ font-size:100%; }
+      }
+      @media screen and (min-width:900px) {
+          .medium{ font-size:150%; }
+      }
+      .medium{
+        font-weight: bold;
       }
     </style>
   </head>
 
-  <body style="background-color:#90EE90">
+  <body style="background-color:#bfbfbf">
     <nav class="navbar navbar-inverse navbar-fixed-top">
       <div class="container-fluid">
         <img align="left" style="margin-top:5px;margin-bottom:5px;margin-right:10px;" src="../img/icon.png" alt="logo" height="42" width="42">
@@ -40,87 +46,78 @@
             <span class="icon-bar"></span>
             <span class="icon-bar"></span>
           </button>
-          <a class="navbar-brand" href="dashboard.php" style="color:white;margin-right:30px;">Dashboard</a>
+          <a class="navbar-brand" href="dashboard.php" style="color:white;margin-right:30px;">EmR Club</a>
         </div>
         <div class="collapse navbar-collapse" id="myNavbar">
           <ul class="nav navbar-nav">
             <li><a href="dashboard.php">Home</a></li>
-            <li><a href="positions.php">Positions</a></li>
-            <li><a href="votersList.php">Voters</a></li>
-            <li><a href="nominees.php">Nominees</a></li>
-            <li><a href="shareLink.php">Share</a></li>
-            <li><a href="viewGraphs.php">View</a></li>
-            <li class="active"><a href="">Control</a></li>
+            <li><a href="positions.php">Projects</a></li>
+            <li><a href="votersList.php">Workshops</a></li>
+            <li class="active"><a href="#">Gallery</a></li>
+            <li><a href="contactus.php">Contact us</a></li>
+            <li><a href="aboutus.php">About us</a></li>
           </ul>
 
-          <ul class="nav navbar-nav navbar-right">
-            <li><a href="adminLogin.php"><span class="fa fa-user-times"></span>  Log out</a></li>
-          </ul>
         </div>
       </div>
     </nav>
 
-    <br><br><br><br>
+    <br><br><br><br><br>
     <div class="container">
-
       <div class="row">
-          <!-- panel starting -->
-            <div class="col-lg-4 col-lg-offset-4">
-              <div class="panel panel-primary">
-                <div class="panel-heading">
-                  <div class="row">
-                    <div class="col-xs-3">
-                      <i class="fa fa-check fa-5x"></i>
-                    </div>
-                    <div class="col-xs-9 text-right">
-                      <div class="huge">ON</div>
-                      <div>Voting Status</div>
-                    </div>
-                  </div>
-                </div>
-                <div class="panel-footer">
-                  <button type="button" class="btn btn-success btn-xs"><span class="pull-left">on <i class="fa fa-check"></i></span></button>
-                  <span class="pull-right">
-                    <button type="button pull-right" class="btn btn-danger btn-xs"><span>off <i class="fa fa-times"></i></span></button>
-                  </span>
-                  <div class="clearfix"></div>
-                </div>
-              </div>
-            </div>
-            <!-- panel ending -->
-      </div>
+        <div class="col-lg-6">
+          <div class="jumbotron">
+            <!-- <h1>Site under construction</h1> -->
+            <!-- <i class="fa fa-terminal fa-2x"></i> -->
+<span class="medium">
+<xmp>
+  <page>
+    not available yet
+  </page>
 
-      <div class="row">
-        <div class="col-lg-4 col-lg-offset-4">
-          <div class="panel panel-default">
-              <div class="panel-heading">
-                <i class="fa fa-clock-o fa-fw"></i> Timeline
-              </div>
-              <!-- /.panel-heading -->
-              <div class="panel-body">
-                <div class="list-group">
-                  <a href="#" class="list-group-item">
-                    <i class="fa fa-calendar-plus-o fa-fw"></i> Created on
-                    <span class="pull-right text-muted small"><em>27 minutes ago</em>
-                    </span>
-                  </a>
-                  <a href="#" class="list-group-item">
-                    <i class="fa fa-check-circle fa-fw"></i> Started on
-                    <span class="pull-right text-muted small"><em>9:49 AM</em>
-                    </span>
-                  </a>
-                  <a href="#" class="list-group-item">
-                    <i class="fa fa-times-circle fa-fw"></i> Will end on
-                    <span class="pull-right text-muted small"><em>Yesterday</em>
-                    </span>
-                  </a>
-                </div>
-                <!-- /.list-group -->
-                <a href="#" class="btn btn-danger btn-block">Delete Account</a>
-              </div>
-              <!-- /.panel-body -->
+  <message>
+    Site under construction
+  </message>
+</xmp>
+</span>
+
+            <p>
+              <!-- <i class="fa fa-server fa-5x"></i> -->
+              <!-- <i class="fa fa-sign-language fa-5x"></i> -->
+              <!-- <i class="fa fa-television fa-5x"></i> -->
+              <!-- <i class="fa fa-wrench fa-5x"></i> -->
+              <!-- <i class="fa fa-wheelchair fa-5x"></i> -->
+              <!-- <i class="fa fa-send-o fa-5x"></i> -->
+            </p>
+
           </div>
+        </div>
 
+        <div class="col-lg-6">
+          <div class="jumbotron">
+            <!-- <h1>Site under construction</h1> -->
+            <!-- <i class="fa fa-terminal fa-2x"></i> -->
+<span class="medium">
+<xmp>
+  <work>
+    under progress...... (-_-)
+  </work>
+
+  <to do>
+    please wait for some time :-)
+  </to do></xmp>
+</span>
+
+            <p>
+              <!-- <i class="fa fa-server fa-5x"></i> -->
+              <!-- <i class="fa fa-sign-language fa-5x"></i> -->
+              <!-- <i class="fa fa-television fa-5x"></i> -->
+              <!-- <i class="fa fa-wrench fa-5x"></i> -->
+              <!-- <i class="fa fa-wheelchair fa-5x"></i> -->
+              <!-- <i class="fa fa-send-o fa-5x"></i> -->
+            </p>
+
+          </div>
         </div>
       </div>
 
@@ -132,8 +129,8 @@
         <div class="row">
           <div class="col-lg-10 col-lg-offset-1 text-center">
             <hr class="small"/>
-            <p class="text-muted"><xmp><develop> Ag </design></xmp></p>
-            <!-- <p class="text-muted" style="color:black;">Copyright &copy; Akhil</p> -->
+            <p class="text-muted" style="color:black;">&copy; Embedded Systems & Robotics Club, NIT Kurukshetra 2018</p>
+            <p class="text-muted"><xmp><develop> MMSK Ag </design></xmp></p>
           </div>
         </div>
       </div>
