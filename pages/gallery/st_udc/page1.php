@@ -4,11 +4,9 @@
     $_SESSION["siteVisited"] = true;
     include 'php/siteViewIncrementer.php';
   }
-
   header("Cache-Control: no-store, no-cache, must-revalidate, max-age=0");
   header("Cache-Control: post-check=0, pre-check=0", false);
   header("Pragma: no-cache");
-
 ?>
 
 <!DOCTYPE html>
@@ -24,51 +22,46 @@
     <link rel="icon" href="../../../img/icon.png" sizes="32x32"/>
 
     <!-- bootstrap core css -->
-    <link href="../../../css/bootstrap.min.css" rel="stylesheet">
+    <!-- <link href="../../../css/bootstrap.min.css" rel="stylesheet"> -->
     <!-- custom css -->
     <link href="../../../css/stylish-portfolio.css" rel="stylesheet">
-    <link href="../../../font-awesome/css/font-awesome.min.css" rel="stylesheet">
+    <!-- <link href="../../../font-awesome/css/font-awesome.min.css" rel="stylesheet"> -->
+
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
     <style>
       @media screen and (min-width:100px) {
           .medium{ font-size:100%; }
           .large{ font-size:125%; font-weight: bold;}
           .primary-text{ font-size:200%; font-weight: bold;}
-
       }
       @media screen and (min-width:900px) {
           .medium{ font-size:150%; }
           .large{ font-size:200%; }
           .primary-text{ font-size:300%; font-weight: bold;}
       }
-
       .medium{
         font-weight: bold;
       }
-
       .hide-bullets {
         list-style:none;
         margin-left: -40px;
         margin-top:20px;
       }
-
       .thumbnail {
         padding: 0;
       }
-
       .carousel-inner>.item>img, .carousel-inner>.item>a>img {
         width: 100%;
       }
-
       #paginationWrapper {
         /*background-color: green;*/
         text-align: center;
       }
-
       #paginationDiv {
         /*background-color: red;*/
         display: inline-block;
       }
-
     </style>
   </head>
 
@@ -130,13 +123,23 @@
         </div>
 
         <div class="col-lg-6" id="slider-thumbs">
-          <ul class="hide-bullets" id="pics-container">
-          </ul>
+          <div class="row">
+            <ul class="hide-bullets" id="pics-container">
+            </ul>
+          </div>
+          <div class="row">
+            <ul style="padding-left:15px; list-style-type:none;">
+              <!-- <a style="text-decoration:none;"><li style="display: inline; padding-right:10px; padding-left:10px; border: solid 1px black;"><</li></a> -->
+              <a href="#" style="text-decoration:none;"><li style="display: inline; padding-right:10px; padding-left:10px; border: solid 1px black;">1</li></a>
+              <a href="page2.php" style="text-decoration:none;"><li style="display: inline; padding-right:10px; padding-left:10px; border: solid 1px black;">2</li></a>
+              <a href="page2.php" style="text-decoration:none;"><li style="display: inline; padding-right:10px; padding-left:10px; border: solid 1px black;">></li></a>
+            </ul>
+          </div>
         </div>
       </div>
 
 
-        <br><br>
+        <!-- <br><br>
         <div id="paginationWrapper">
             <div id="paginationDiv">
               <ul style="list-style-type:none;">
@@ -147,7 +150,7 @@
                 <a style="text-decoration:none;"><li style="display: inline; padding-right:10px; padding-left:10px; border: solid 1px black;">></li></a>
               </ul>
             </div>
-        </div>
+        </div> -->
 
       </div>
 
@@ -155,44 +158,39 @@
 
     <script>
       loadPics();
-
       function loadPics(){
-        var startIndex = 0;
-        var endIndex = 17;
         var thumnbnailsString ='';
         var carouselString = '';
+        var start=1, end=16;
         // var carouselString =
         // '<div class="active item" data-slide-number="0">\
         //   <img class="img-responsive img-rounded" src="/img/gallery/st_udc/udc1.jpg">\
         // </div>';
-
         // creating thumbnails html string
-        for(x=1;x<17;x++){
 
+        for(x=0;x<end-start+1;x++){
           thumnbnailsString +=
           '<li class="col-lg-3">\
             <a class="thumbnail" id="carousel-selector-'+x+'">\
-              <img class="img-responsive" src="/img/gallery/st_udc/udc'+x+'.jpg">\
+              <img class="img-responsive" src="/img/gallery/st_udc/udc'+(x+start)+'.jpg">\
             </a>\
           </li>';
-
-          if(x==1){
+          if(x==0){
             carouselString +=
-            '<div class="active item" data-slide-number="0">\
-              <img class="img-responsive img-rounded" src="/img/gallery/st_udc/udc1.jpg">\
+            '<div class="active item" data-slide-number="'+x+'">\
+              <img class="img-responsive img-rounded" src="/img/gallery/st_udc/udc'+(x+start)+'.jpg">\
             </div>';
           }
           else{
             carouselString +=
             '<div class="item" data-slide-number="'+x+'">\
-            <img class="img-responsive img-rounded" src="/img/gallery/st_udc/udc'+x+'.jpg">\
+            <img class="img-responsive img-rounded" src="/img/gallery/st_udc/udc'+(x+start)+'.jpg">\
             </div>';
           }
         }
         document.getElementById("carousel-container").innerHTML = carouselString;
         document.getElementById("pics-container").innerHTML = thumnbnailsString;
       }
-
     </script>
 
 
@@ -214,16 +212,16 @@
     </footer>
 
     <!-- jquery -->
-    <script src="../../../js/jquery-3.2.1.js"></script>
-    <script src="../../../js/bootstrap.min.js"></script>
+    <!-- <script src="../../../js/jquery-3.2.1.js"></script> -->
+    <!-- <script src="../../../js/bootstrap.min.js"></script> -->
     <script src="../../../js/bottomScrollbar.js"></script>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
     <script>
       jQuery(document).ready(function($) {
-
           $('#myCarousel').carousel({
                   interval: 5000
           });
-
           //Handles the carousel thumbnails
           $('[id^=carousel-selector-]').click(function () {
           var id_selector = $(this).attr("id");
@@ -254,7 +252,6 @@
         xhttp.open("GET", "../../../php/pageViewIncrementer.php", true);
         xhttp.send();
       }
-
       loadSiteCount();
       function loadSiteCount() {
         var xhttp = new XMLHttpRequest();
